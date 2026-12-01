@@ -1,0 +1,4 @@
+deep-translator
+transformers
+torch
+sentencepiece
